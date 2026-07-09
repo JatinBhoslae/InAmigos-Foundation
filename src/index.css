@@ -58,6 +58,13 @@ button, input, textarea, select {
   font-family: inherit;
 }
 
+/* Accessibility Focus States */
+*:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 /* Custom Scrollbar */
 ::-webkit-scrollbar {
   width: 10px;

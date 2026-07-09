@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import ReactCountUp from 'react-countup';
 import { useInView } from 'react-intersection-observer';
 import { FaChevronRight } from 'react-icons/fa';
@@ -8,6 +8,10 @@ import './Hero.css';
 const CountUp = ReactCountUp.default || ReactCountUp;
 
 export default function Hero() {
+  const { scrollY } = useScroll();
+  const yBg = useTransform(scrollY, [0, 1000], [0, 300]);
+  const yVisual = useTransform(scrollY, [0, 1000], [0, 150]);
+
   const { ref, inView } = useInView({
     triggerOnce: true,
     threshold: 0.1,
@@ -26,8 +30,8 @@ export default function Hero() {
 
   return (
     <section className="hero-section" id="home">
-      {/* Background visual illustration using abstract CSS styling */}
-      <div className="hero-mesh-overlay" />
+      {/* Background visual illustration using abstract CSS styling with parallax */}
+      <motion.div className="hero-mesh-overlay" style={{ y: yBg }} />
       
       <div className="container hero-container">
         <div className="hero-content">
@@ -82,7 +86,7 @@ export default function Hero() {
         </div>
 
         {/* Hero Illustrative Floating Card Stack */}
-        <div className="hero-visual" ref={ref}>
+        <motion.div className="hero-visual" ref={ref} style={{ y: yVisual }}>
           <motion.div
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -124,7 +128,7 @@ export default function Hero() {
             </div>
             <p>States Reached</p>
           </motion.div>
-        </div>
+        </motion.div>
       </div>
       
       {/* Wave Divider */}

@@ -1,0 +1,59 @@
+/* 404 Not Found Page */
+.not-found-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--background);
+  padding: 2rem;
+  text-align: center;
+}
+
+.not-found-container {
+  max-width: 520px;
+}
+
+.not-found-icon {
+  font-size: 3.5rem;
+  color: var(--accent);
+  margin-bottom: 1rem;
+}
+
+.not-found-title {
+  font-family: var(--font-display);
+  font-size: 8rem;
+  font-weight: 900;
+  line-height: 1;
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 0.5rem;
+}
+
+.not-found-subtitle {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1rem;
+}
+
+.not-found-desc {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.not-found-btn {
+  font-size: 1rem;
+  padding: 1rem 2.5rem;
+}
+
+@media (max-width: 576px) {
+  .not-found-title {
+    font-size: 5rem;
+  }
+  .not-found-subtitle {
+    font-size: 1.25rem;
+  }
+}

@@ -187,13 +187,8 @@
   }
 }
 
-.heart-text {
-  display: flex;
-  align-items: center;
-  gap: 0.25rem;
-}
-
-.heart-icon-footer {
-  color: #ef4444;
-  animation: pulse 2s infinite ease-in-out;
+.developer-credit {
+  font-size: 0.85rem;
+  color: #64748b;
+  font-style: italic;
 }

@@ -44,7 +44,7 @@ export default function Stats() {
   ];
 
   return (
-    <section className="stats-section" id="impact" ref={ref}>
+    <section className="stats-section" id="stats" ref={ref}>
       <div className="container">
         <div className="stats-header text-center">
           <span className="section-subtitle">Our Impact</span>
