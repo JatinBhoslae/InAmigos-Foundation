@@ -1,0 +1,5 @@
+/* Global App Layout Settings */
+main {
+  min-height: 100vh;
+  padding-top: 80px; /* offset for sticky navbar */
+}

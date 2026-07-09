@@ -1,0 +1,51 @@
+/* Custom Cursor Styles */
+.custom-cursor-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--primary);
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 100000;
+  transition: width 0.2s, height 0.2s, background-color 0.2s;
+}
+
+.custom-cursor-glow {
+  width: 32px;
+  height: 32px;
+  border: 1.5px solid var(--primary);
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 99999;
+  transition: width 0.3s cubic-bezier(0.1, 0.8, 0.3, 1), 
+              height 0.3s cubic-bezier(0.1, 0.8, 0.3, 1), 
+              border-color 0.3s, 
+              background-color 0.3s;
+}
+
+/* Hover States */
+.custom-cursor-dot.hover {
+  width: 4px;
+  height: 4px;
+  background-color: var(--accent);
+}
+
+.custom-cursor-glow.hover {
+  width: 54px;
+  height: 54px;
+  border-color: var(--accent);
+  background-color: rgba(255, 183, 3, 0.05);
+}
+
+/* Disable default cursor on desktop when custom cursor is active */
+@media (min-width: 769px) {
+  body {
+    cursor: none;
+  }
+  a, button, select, input, textarea {
+    cursor: none !important;
+  }
+}

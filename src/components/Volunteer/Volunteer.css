@@ -1,0 +1,170 @@
+.volunteer-section {
+  padding: 8rem 0;
+  background-color: var(--background);
+}
+
+.volunteer-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+@media (max-width: 991px) {
+  .volunteer-grid {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+.volunteer-form-box {
+  padding: 3rem 2.5rem;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.volunteer-form-box h3 {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--dark);
+}
+
+.v-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  background: var(--background);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.input-group:focus-within {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(46, 139, 87, 0.15);
+}
+
+.input-icon {
+  padding: 1rem 1.25rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.input-group input,
+.input-group textarea {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  padding: 1rem 1rem 1rem 0;
+  font-size: 0.95rem;
+  color: var(--dark);
+}
+
+.textarea-group {
+  align-items: flex-start;
+}
+
+.textarea-group textarea {
+  padding: 1rem;
+  resize: none;
+}
+
+.v-submit-btn {
+  width: 100%;
+  padding: 1rem;
+}
+
+.success-msg {
+  text-align: center;
+  padding: 3rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.success-msg h4 {
+  color: var(--primary);
+  font-size: 1.35rem;
+}
+
+.success-msg p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+/* Volunteer Profiles Stack */
+.volunteer-profiles-box h3 {
+  font-family: var(--font-primary);
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--dark);
+}
+
+.profiles-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.volunteer-profile-card {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  align-items: center;
+  background: white;
+  border: 1px solid var(--border);
+}
+
+.v-profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--border);
+}
+
+.v-profile-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.v-profile-details h4 {
+  font-family: var(--font-primary);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.v-role {
+  font-size: 0.85rem;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.v-contact-icons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+.v-contact-icons a {
+  color: var(--text-muted);
+  transition: color 0.3s ease;
+  font-size: 1rem;
+}
+
+.v-contact-icons a:hover {
+  color: var(--primary);
+}
