@@ -1,86 +1,198 @@
-# InAmigos Foundation 🌍
+# 📖 InAmigos Foundation - NGO Awareness Website
 
-A modern, high-performance, and fully responsive web application built for **InAmigos Foundation**, a registered Section 8 Non-Profit Organization in India. 
+A modern, responsive NGO awareness website developed to showcase the mission, initiatives, and social impact of InAmigos Foundation.
 
-The platform is designed to showcase the foundation's core initiatives (education, animal welfare, environmental sustainability, and women empowerment), drive volunteer engagement, and establish a professional digital presence.
+---
+
+## 🌐 Live Demo
+
+- **Website**: [https://in-amigos-foundation-seven.vercel.app/](https://in-amigos-foundation-seven.vercel.app/)
+- **GitHub Repository**: [https://github.com/JatinBhoslae/InAmigos-Foundation](https://github.com/JatinBhoslae/InAmigos-Foundation)
+
+---
+
+## 📌 About the Project
+
+The InAmigos Foundation NGO Awareness Website is a responsive web application developed to spread awareness about the foundation's mission, projects, and community initiatives.
+
+The website presents information in a clean and engaging format, making it easier for visitors to learn about the organization's work and encouraging them to participate as volunteers or supporters.
+
+The project was developed as part of a Web Development Internship Assignment, focusing on modern frontend development practices and responsive user interface design.
 
 ---
 
 ## ✨ Features
 
-- **Premium UI/UX**: Custom design system featuring glassmorphism, dynamic gradients, and carefully crafted micro-interactions.
-- **High Performance**: Built on top of **Vite** and **React 19**, ensuring lightning-fast load times and smooth client-side routing.
-- **Scroll Animations**: Engaging viewport-triggered animations powered by **Framer Motion** and the Intersection Observer API.
-- **Fully Responsive**: Flawless experience across desktop, tablet, and mobile devices.
-- **Dynamic Counters**: Animated statistics to display real-time impact numbers (`react-countup`).
-- **Interactive Galleries & Carousels**: Swipeable galleries and testimonials (`swiper.js`).
-- **SEO Optimized**: Includes `robots.txt`, `sitemap.xml`, and semantic HTML structure.
+- 🏠 **Modern Hero Section**: Immersive entrance with floating cards and parallax scroll.
+- 📖 **About InAmigos Foundation**: Organization background and operational framework.
+- 🎯 **Mission & Vision**: Clear layout of core goals.
+- ❤️ **Core Values**: Engaging visuals highlighting the foundation's principles.
+- 🌍 **NGO Projects Showcase**: Real-time project highlights featuring actual on-ground photography.
+- 📊 **Social Impact Section**: Dynamic progress bars and a roadmap timeline.
+- 🖼️ **Interactive Image Gallery**: Filterable, swipeable image gallery with lightbox.
+- 🤝 **Volunteer & Support Section**: Volunteer application form and active supervisor profiles.
+- 📞 **Contact Section**: Direct contact details and messaging form.
+- 📱 **Fully Responsive Design**: Flawless experience across desktop, tablet, and mobile devices.
+- ✨ **Smooth Scroll Animations**: Viewport-triggered animations powered by Framer Motion.
+- 🎨 **Modern UI**: Custom design system featuring glassmorphism, dynamic gradients, and carefully crafted micro-interactions.
 
 ---
 
-## 🛠️ Technology Stack
+## 🌟 NGO Projects Covered
 
-- **Framework**: React 19 (Vite)
-- **Styling**: Modern Vanilla CSS3 (Custom Properties, Flexbox/Grid)
-- **Animation**: Framer Motion, CSS Keyframes
-- **Icons**: React Icons (FontAwesome)
-- **Utilities**: 
-  - `react-intersection-observer` (Scroll-based triggers)
-  - `react-countup` (Animated numbers)
-  - `swiper` (Touch-enabled sliders)
+- 🍛 **Seva**: Supporting underprivileged communities through food distribution, clothing drives, and essential aid.
+- 📚 **Bachpanshala**: Providing educational opportunities and learning support for children from underserved communities.
+- 🐾 **Jeev**: Promoting animal welfare through rescue, care, and awareness initiatives.
+- 👩 **Udaan**: Empowering women through skill development, education, and self-reliance programs.
+- 🌱 **Prakriti**: Encouraging environmental conservation through plantation drives and sustainability campaigns.
+- 🚀 **Vikas**: Helping students and young professionals develop practical skills through internships and career-oriented programs.
 
 ---
 
-## 🚀 Key Sections
+## 🛠️ Tech Stack
 
-- **Hero**: Immersive entrance with floating cards and call-to-action.
-- **About Us**: Organization background, mission, and vision.
-- **Impact & Achievements**: Showcases official certifications (80G, CSR-1, NGO Darpan).
-- **Campaigns**: Real-time project highlights (Project BachpanShala, Project Udaan, Project Jeev, etc.) featuring actual on-ground photography.
-- **Volunteer Journey**: Interactive timeline explaining the volunteer onboarding process.
-- **Testimonials & Gallery**: Filterable image gallery and illustrative stories.
+**Frontend**
+- React.js (React 19)
+- Vite
+- JavaScript (ES6+)
+- HTML5 & CSS3 (Vanilla CSS with CSS Variables)
 
----
-
-## 💻 Getting Started
-
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/JatinBhoslae/InAmigos-Foundation.git
-   cd InAmigos-Foundation
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
-
-4. **Open your browser:**
-   Navigate to `http://localhost:5173` to view the application.
+**Libraries**
+- React Router DOM
+- React Icons
+- Framer Motion
+- React CountUp
+- React Intersection Observer
+- Swiper
 
 ---
 
-## 📜 Available Scripts
+## 📂 Project Structure
 
-In the project directory, you can run:
-
-- `npm run dev`: Runs the app in development mode.
-- `npm run build`: Builds the app for production to the `dist` folder.
-- `npm run lint`: Lints the project files to catch potential errors.
-- `npm run preview`: Locally preview the production build.
+```text
+src/
+│
+├── assets/
+│   ├── images/
+│   └── icons/
+│
+├── components/
+│   ├── About/
+│   ├── Achievements/
+│   ├── BackToTop/
+│   ├── Campaigns/
+│   ├── Contact/
+│   ├── CustomCursor/
+│   ├── FAQ/
+│   ├── Footer/
+│   ├── Gallery/
+│   ├── Hero/
+│   ├── Impact/
+│   ├── Loader/
+│   ├── MissionVision/
+│   ├── Navbar/
+│   ├── NotFound/
+│   ├── ProjectCard/
+│   ├── Projects/
+│   ├── ScrollProgress/
+│   ├── Stats/
+│   ├── Testimonials/
+│   ├── Values/
+│   ├── Volunteer/
+│   └── VolunteerJourney/
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
 
 ---
 
-## 📄 License
+## 💡 Key Highlights
 
-This project is proprietary and built specifically for the **InAmigos Foundation**. All rights reserved.
+- Responsive layout for all screen sizes
+- Clean and user-friendly interface
+- Organized component-based architecture
+- Reusable React components
+- Smooth scrolling and interactive 3D parallax animations
+- Optimized for readability, accessibility, and high Lighthouse scores
+
+---
+
+## 🚀 Getting Started
+
+### Clone the Repository
+```bash
+git clone https://github.com/JatinBhoslae/InAmigos-Foundation.git
+```
+
+### Move into the project directory:
+```bash
+cd InAmigos-Foundation
+```
+
+### Install dependencies:
+```bash
+npm install
+```
+
+### Run the development server:
+```bash
+npm run dev
+```
+
+### Build for production:
+```bash
+npm run build
+```
+
+### Preview the production build:
+```bash
+npm run preview
+```
+
+---
+
+## 📱 Responsive Design
+
+The website is fully optimized for:
+- 💻 Desktop
+- 💼 Laptop
+- 📱 Tablet
+- 📲 Mobile Devices
+
+---
+
+## 🎯 Objectives
+
+- Increase awareness about the work of InAmigos Foundation.
+- Present the NGO's initiatives in a structured and engaging format.
+- Encourage volunteering and community participation.
+- Deliver a clean, responsive, and professional user experience.
+
+---
+
+## 📈 Future Improvements
+
+- Multi-language support
+- Donation integration (API connections)
+- Backend integration for volunteer and contact forms
+- Blog & News section
+- Dynamic content management (CMS integration)
+- Event calendar
+
+---
+
+## 👨‍💻 Developer
+
+**Jatin Bhosale**
+- GitHub: [https://github.com/JatinBhoslae](https://github.com/JatinBhoslae)
+- LinkedIn: [https://www.linkedin.com/in/jatin-bhosale](https://www.linkedin.com/in/jatin-bhosale)
+
+---
+
+## 🙏 Acknowledgements
+
+This project was created as part of a Web Development Internship Assignment to promote awareness about InAmigos Foundation and its social initiatives. The project content is based on information available through the foundation's official website and public social media channels, presented in an original, user-friendly format.
+
+⭐ **If you like this project, consider giving it a star on GitHub!**
